@@ -29,3 +29,58 @@ img {
 }
 
 /* END TEMPLATE */
+
+:root {
+  --color-one: #82cade;
+  --color-two: #2389aa;
+  --color-three: #e0b0c6;
+}
+
+:root.autumn {
+  --color-one: #d5af06;
+  --color-two: #963903;
+  --color-three: #33440c;
+}
+
+:root.winter {
+  --color-one: #322486;
+  --color-two: #005c71;
+  --color-three: #c40678;
+}
+
+:root.spring {
+  --color-one: #e6314a;
+  --color-two: #fdb613;
+  --color-three: #f4df76;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+#weather {
+  margin: auto;
+  background-color: var(--color-three);
+  color: var(--color-two);
+  border: 2px dashed var(--color-one);
+  width: 40%;
+}
+
+#weather>p {
+  font-size:  1.2rem;
+  
+}
+
+#display {
+  background-color: whitesmoke;
+  color: darkblue;
+  height: auto;
+  width: auto;
+  border: 2px dashed var(--color-one);
+}
+
+.alert {
+  color: red;
+}

@@ -3,12 +3,22 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title></title>
+        <title>Get your weather here</title>
         <meta name="description" content="">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        
-        
+        <div class="page">
+            <form id="weather">
+                <p>Search for the city's weather you are interested in.</p>
+                <input type="search" id="searchLocation">
+                <button type="button" id="searchButton">Search</button>
+                <input type="reset" value="Reset">
+            </form>
+            <div id="display"></div>
+            <div id="footer"></div>
+        </div>
+        <script src="index.js"></script>
     </body>
 </html>
